@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 02</title>
+</head>
+
+<body>
+    <input type="number" id="input1" placeholder="Радиус">
+    <input type="number" id="input2" placeholder="Высота">
+    <button id="btn">=</button>
+
+    <p id="result"></p>
+
+    <script>
+        let input1 = document.querySelector("#input1");
+        let input2 = document.querySelector("#input2");
+        let btn = document.querySelector("#btn");
+        let result = document.querySelector("#result");
+
+        btn.addEventListener("click", calculate);
+
+        function calculate() {
+            let radius = Number(input1.value);
+            let height = Number(input2.value);
+
+            let volume = 3.14 * radius ** 2 * height;
+
+            result.textContent = "Объем цилиндра: " + volume;
+        }
+    </script>
+</body>
+
+</html>
